@@ -14,9 +14,6 @@ export const metadata: Metadata = {
   title: "Maruf Khan",
   description:
     "React Native and MERN Stack developer with hands-on production experience building large-scale mobile applications used by thousands of users.",
-  icons: {
-    icon: "/images/avatar2.jpeg",
-  },
   openGraph: {
     title: "Maruf Khan",
     description:
