@@ -12,7 +12,7 @@ export function ProjectsSection() {
 
   return (
     <>
-      <section className="w-full overflow-hidden pt-20 tb:pt-[100px] dt:pt-[120px]">
+      <section id="projects" className="w-full overflow-hidden pt-20 tb:pt-[100px] dt:pt-[120px]">
         {/* Heading — constrained to section max-width */}
         <div className="mx-auto flex w-full max-w-[1180px] flex-col px-5 tb:max-w-[900px] tb:px-[30px] dt:max-w-[1180px] dt:px-0">
           <h2 className="w-full max-w-[320px] whitespace-pre-wrap text-[46px] font-semibold leading-[1em] tracking-[-0.02em] text-ink tb:max-w-[460px] tb:text-[62px] dt:text-[76px]">

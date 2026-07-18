@@ -94,13 +94,16 @@ export function ExperienceSection() {
         {/* Timeline */}
         <div
           ref={containerRef}
-          className="relative ml-6 border-l-2 border-black-10 pl-10 tb:ml-6 tb:pl-10"
+          className="relative ml-6 pl-[42px] tb:ml-6 tb:pl-[42px]"
         >
-          {/* Growing ink overlay on the base line */}
-          <motion.div
-            className="pointer-events-none absolute left-[-1px] top-0 w-[2px] origin-top bg-ink"
-            style={{ height: reduce ? "100%" : lineHeight }}
-          />
+          {/* Base line starts below the first dot (dot top 6px + 14px height) */}
+          <div className="pointer-events-none absolute bottom-0 left-[-1px] top-5 w-[2px] bg-black-10">
+            {/* Growing ink overlay on the base line */}
+            <motion.div
+              className="w-full origin-top bg-ink"
+              style={{ height: reduce ? "100%" : lineHeight }}
+            />
+          </div>
 
           {EXPERIENCE.map((exp, i) => {
             const isActive = i < activeCount;
