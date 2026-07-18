@@ -10,6 +10,7 @@ const archivo = Archivo({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://maruf-portfolio-mu.vercel.app"),
   title: "Maruf Khan",
   description:
     "React Native and MERN Stack developer with hands-on production experience building large-scale mobile applications used by thousands of users.",
