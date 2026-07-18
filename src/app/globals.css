@@ -7,9 +7,22 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: "Geist", "Geist Fallback", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "Geist Mono", "Geist Mono Fallback", ui-monospace, monospace;
+  --font-sans: var(--font-archivo), "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, monospace;
   --font-heading: var(--font-sans);
+  /* majd-portfolio breakpoints: tb = tablet (810px), dt = desktop (1280px) */
+  --breakpoint-tb: 810px;
+  --breakpoint-dt: 1280px;
+  /* majd-portfolio design tokens */
+  --color-cream: var(--cream);
+  --color-cream-90: var(--cream-90);
+  --color-cream-50: var(--cream-50);
+  --color-cream-30: var(--cream-30);
+  --color-cream-10: var(--cream-10);
+  --color-ink: var(--ink);
+  --color-ink-50: var(--ink-50);
+  --color-black-10: var(--black-10);
+  --color-accent-pink: var(--accent-pink);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -49,7 +62,18 @@
 }
 
 :root {
-  --background: oklch(1 0 0);
+  /* majd-portfolio palette (extracted from Framer tokens) */
+  --cream: #faf7f3;
+  --cream-90: rgba(250, 247, 243, 0.9);
+  --cream-50: rgba(250, 247, 243, 0.5);
+  --cream-30: rgba(250, 247, 243, 0.3);
+  --cream-10: rgba(250, 247, 243, 0.1);
+  --ink: #111111;
+  --ink-50: rgba(17, 17, 17, 0.5);
+  --black-10: rgba(0, 0, 0, 0.1);
+  --accent-pink: #eb4d6d;
+
+  --background: #faf7f3;
   --foreground: oklch(0.145 0 0);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.145 0 0);
@@ -122,9 +146,59 @@
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-cream text-ink;
   }
   html {
     @apply font-sans;
   }
+}
+
+/* Full-page film-grain overlay (site uses a tiled noise PNG above all content) */
+.noise-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.04;
+  background-image: url("/images/noise.png");
+  background-size: 161px;
+  background-repeat: repeat;
+}
+
+/* Rolling text hover (Framer pattern): each letter carries a text-shadow copy one
+   line-height below; hovering the trigger rolls letters up to reveal the copy. */
+.rolling-text {
+  display: flex;
+  overflow: hidden;
+  width: max-content;
+  user-select: none;
+}
+.rolling-text > span {
+  display: block;
+  white-space: pre;
+  flex-shrink: 0;
+  backface-visibility: hidden;
+  text-shadow: 0 var(--roll-distance) 0 currentColor;
+  transition: transform 0.5s cubic-bezier(0.68, -0.05, 0.32, 1.05);
+  transition-delay: calc(var(--roll-index) * 0.02s);
+}
+.group\/roll:hover .rolling-text > span,
+.rolling-trigger:hover .rolling-text > span {
+  transform: translateY(calc(var(--roll-distance) * -1));
+}
+
+/* Framer-style appear entrance: pre-state set via .appear-init, released on reveal */
+.appear-init {
+  opacity: 0.001;
+  transform: translateY(10px);
+  filter: blur(var(--appear-blur, 10px));
+}
+.appear-done {
+  opacity: 1;
+  transform: translateY(0);
+  filter: blur(0);
+  transition:
+    opacity 0.8s cubic-bezier(0.44, 0, 0.56, 1),
+    transform 0.8s cubic-bezier(0.44, 0, 0.56, 1),
+    filter 0.8s cubic-bezier(0.44, 0, 0.56, 1);
+  transition-delay: var(--appear-delay, 0s);
 }
