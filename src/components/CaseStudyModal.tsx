@@ -200,12 +200,12 @@ export default function CaseStudyModal({
                           animate="center"
                           exit="exit"
                           transition={{ duration: 0.3, ease: EASE_PRECISE }}
-                          className="flex justify-center gap-3 sm:gap-4"
+                          className="flex justify-center gap-3 px-1.5 sm:gap-4"
                         >
                           {pageItems.map((src, i) => {
                             const n = safePage * perPage + i + 1;
                             return (
-                              <div key={src} className="w-28 shrink-0 sm:w-33">
+                              <div key={src} className="w-28 min-w-0 sm:w-33 sm:shrink-0">
                                 <PhoneFrame
                                   src={src}
                                   alt={`${project.name} screenshot ${n} of ${count}`}
