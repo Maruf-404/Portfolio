@@ -151,7 +151,7 @@ export default function CaseStudyModal({
               <X size={16} weight="bold" aria-hidden="true" />
             </button>
 
-            <div className="relative z-10 flex flex-col overflow-y-auto p-5 sm:p-6 md:p-8">
+            <div className="relative z-10 flex flex-col overflow-y-auto p-5 pb-8 sm:p-6 sm:pb-9 md:p-8 md:pb-10">
               {/* header */}
               {project.sector && (
                 <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-ink-50">
@@ -272,7 +272,7 @@ export default function CaseStudyModal({
                       href={project.appStoreUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex min-h-11 items-center justify-center gap-2 whitespace-nowrap rounded-full bg-ink px-5 text-sm font-medium text-cream transition-[transform,background-color] duration-150 hover:-translate-y-0.5 hover:bg-accent-pink active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-pink"
+                      className="inline-flex min-h-11 items-center justify-center gap-2 whitespace-nowrap rounded-full border border-ink bg-ink px-5 text-sm font-medium text-cream transition-colors duration-300 hover:bg-cream hover:text-ink active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
                     >
                       <AppleLogo size={18} weight="fill" aria-hidden="true" />
                       App Store
@@ -283,7 +283,7 @@ export default function CaseStudyModal({
                       href={project.playStoreUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex min-h-11 items-center justify-center gap-2 whitespace-nowrap rounded-full bg-ink px-5 text-sm font-medium text-cream transition-[transform,background-color] duration-150 hover:-translate-y-0.5 hover:bg-accent-pink active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-pink"
+                      className="inline-flex min-h-11 items-center justify-center gap-2 whitespace-nowrap rounded-full border border-ink bg-ink px-5 text-sm font-medium text-cream transition-colors duration-300 hover:bg-cream hover:text-ink active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
                     >
                       <AndroidLogo size={18} weight="fill" aria-hidden="true" />
                       Play Store
@@ -294,7 +294,7 @@ export default function CaseStudyModal({
                       href={project.link}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex min-h-11 items-center justify-center gap-2 whitespace-nowrap rounded-full border border-ink/15 bg-cream px-5 text-sm font-medium text-ink transition-[transform,background-color,color] duration-150 hover:-translate-y-0.5 hover:bg-ink hover:text-cream active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-pink"
+                      className="inline-flex min-h-11 items-center justify-center gap-2 whitespace-nowrap rounded-full border border-ink bg-cream px-5 text-sm font-medium text-ink transition-colors duration-300 hover:bg-ink hover:text-cream active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
                     >
                       Website <ArrowUpRight size={16} weight="bold" aria-hidden="true" />
                     </a>
