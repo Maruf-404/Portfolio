@@ -3,7 +3,14 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { ArrowUpRight, CaretLeft, CaretRight, X } from "@phosphor-icons/react";
+import {
+  AndroidLogo,
+  AppleLogo,
+  ArrowUpRight,
+  CaretLeft,
+  CaretRight,
+  X,
+} from "@phosphor-icons/react";
 import { EASE_PRECISE } from "@/lib/motion";
 import PhoneFrame from "./PhoneFrame";
 import type { ProjectWithAliases } from "@/lib/projects";
@@ -254,16 +261,45 @@ export default function CaseStudyModal({
                 ))}
               </div>
 
-              {/* CTA — omitted when no link or link is a placeholder "#" */}
-              {project.link && project.link !== "#" && (
-                <a
-                  href={project.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-7 inline-flex min-h-11 w-min items-center justify-center gap-2 whitespace-nowrap rounded-full bg-ink px-5 text-sm font-medium text-cream transition-[transform,background-color] duration-150 hover:-translate-y-0.5 hover:bg-accent-pink active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-pink"
-                >
-                  Visit app <ArrowUpRight size={16} weight="bold" aria-hidden="true" />
-                </a>
+              {/* CTAs — store download buttons plus website link; each renders
+                  only when its URL is set (placeholder "#" links are omitted) */}
+              {(project.appStoreUrl ||
+                project.playStoreUrl ||
+                (project.link && project.link !== "#")) && (
+                <div className="mt-7 flex flex-wrap items-center gap-3">
+                  {project.appStoreUrl && (
+                    <a
+                      href={project.appStoreUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex min-h-11 items-center justify-center gap-2 whitespace-nowrap rounded-full bg-ink px-5 text-sm font-medium text-cream transition-[transform,background-color] duration-150 hover:-translate-y-0.5 hover:bg-accent-pink active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-pink"
+                    >
+                      <AppleLogo size={18} weight="fill" aria-hidden="true" />
+                      App Store
+                    </a>
+                  )}
+                  {project.playStoreUrl && (
+                    <a
+                      href={project.playStoreUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex min-h-11 items-center justify-center gap-2 whitespace-nowrap rounded-full bg-ink px-5 text-sm font-medium text-cream transition-[transform,background-color] duration-150 hover:-translate-y-0.5 hover:bg-accent-pink active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-pink"
+                    >
+                      <AndroidLogo size={18} weight="fill" aria-hidden="true" />
+                      Play Store
+                    </a>
+                  )}
+                  {project.link && project.link !== "#" && (
+                    <a
+                      href={project.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex min-h-11 items-center justify-center gap-2 whitespace-nowrap rounded-full border border-ink/15 bg-cream px-5 text-sm font-medium text-ink transition-[transform,background-color,color] duration-150 hover:-translate-y-0.5 hover:bg-ink hover:text-cream active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-pink"
+                    >
+                      Website <ArrowUpRight size={16} weight="bold" aria-hidden="true" />
+                    </a>
+                  )}
+                </div>
               )}
             </div>
           </motion.div>

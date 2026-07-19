@@ -9,6 +9,10 @@ export interface Project {
   coverScreenshot?: string;
   stack: string[];
   link: string;
+  /** App Store listing URL — shows the iOS download button when set. */
+  appStoreUrl?: string;
+  /** Google Play listing URL — shows the Android download button when set. */
+  playStoreUrl?: string;
   featured: boolean;
 }
 
@@ -33,6 +37,8 @@ export const projects: Project[] = [
     coverScreenshot: "/images/kittyhawk-home.jpeg",
     stack: ["REACT NATIVE", "NODE.JS", "FIREBASE", "SUPABASE"],
     link: "https://kittyhawk.com",
+    appStoreUrl: "https://apps.apple.com/us/app/kittyhawk/id6756491885",
+    playStoreUrl: "https://play.google.com/store/apps/details?id=com.kittyhawk",
     featured: true,
   },
   {
@@ -52,6 +58,8 @@ export const projects: Project[] = [
     coverScreenshot: "/images/grodify-home.jpeg",
     stack: ["REACT NATIVE", "NODE.JS", "FIREBASE"],
     link: "https://grodify.com",
+    appStoreUrl: "https://apps.apple.com/us/app/grodify/id6775804302",
+    playStoreUrl: "https://play.google.com/store/apps/details?id=com.grodify",
     featured: true,
   },
   {
