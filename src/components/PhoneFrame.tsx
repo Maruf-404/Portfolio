@@ -1,5 +1,5 @@
 // Realistic iPhone frame — accurate 9:19.5 ratio, squircle corners, titanium
-// side buttons, and a uniform bezel.
+// side buttons, uniform bezel, and Dynamic Island.
 // Insets/radii are paired as "% of width / equivalent % of height" (×9/19.5)
 // so the bezel and corners stay uniform despite CSS percentage rules.
 interface PhoneFrameProps {
@@ -84,9 +84,6 @@ export default function PhoneFrame({ src, alt, eager = false, className = "" }: 
           className="absolute overflow-hidden bg-black"
           style={{ inset: "1.57% 3.4%", borderRadius: "11.6% / 5.35%" }}
         >
-          {/* No fake Dynamic Island / home indicator overlays — the app
-              screenshots already include their own status bar and chrome,
-              so overlays would double up and cover real content. */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={src}
@@ -94,6 +91,24 @@ export default function PhoneFrame({ src, alt, eager = false, className = "" }: 
             loading={eager ? "eager" : "lazy"}
             className="h-full w-full object-cover"
           />
+
+          {/* Dynamic Island — true device proportions (126×37pt on a 393×852pt
+              screen): ~31% wide, 3.4:1 pill, floating inside the status bar so
+              it doesn't cover app content below */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute left-1/2 z-20 -translate-x-1/2 rounded-full bg-black"
+            style={{ top: "1.3%", width: "31%", aspectRatio: "3.4 / 1" }}
+          >
+            {/* camera lens glint */}
+            <div
+              className="absolute right-[8%] top-1/2 aspect-square w-[22%] -translate-y-1/2 rounded-full"
+              style={{
+                background:
+                  "radial-gradient(circle at 35% 35%, #2e3441 0%, #14161c 55%, #000 100%)",
+              }}
+            />
+          </div>
         </div>
 
         {/* Subtle glass sheen */}
