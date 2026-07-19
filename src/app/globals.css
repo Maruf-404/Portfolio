@@ -153,6 +153,39 @@
   }
 }
 
+/* Slim ink-on-cream scrollbars matching the site theme — applied to the page
+   and to any nested scroller via .themed-scrollbar. Modern browsers use the
+   standard properties; Safari falls back to the -webkit pseudo-elements. */
+html,
+.themed-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(17, 17, 17, 0.3) transparent;
+}
+html::-webkit-scrollbar,
+.themed-scrollbar::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+html::-webkit-scrollbar-track,
+.themed-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+html::-webkit-scrollbar-thumb,
+.themed-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(17, 17, 17, 0.3);
+  border-radius: 9999px;
+}
+html::-webkit-scrollbar-thumb:hover,
+.themed-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(17, 17, 17, 0.5);
+}
+html::-webkit-scrollbar-button,
+.themed-scrollbar::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
 /* Full-page film-grain overlay (site uses a tiled noise PNG above all content) */
 .noise-overlay {
   position: absolute;

@@ -155,7 +155,7 @@ export default function CaseStudyModal({
                 which makes this nested scroller wheel-dead without it */}
             <div
               data-lenis-prevent
-              className="relative z-10 flex min-h-0 flex-col overflow-y-auto p-5 sm:p-6 md:p-8"
+              className="themed-scrollbar relative z-10 flex min-h-0 flex-col overflow-y-auto p-5 sm:p-6 md:p-8"
             >
               {/* header */}
               {project.sector && (
