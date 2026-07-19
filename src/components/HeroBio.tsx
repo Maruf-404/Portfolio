@@ -91,7 +91,7 @@ function HeroSection() {
   return (
     <section
       id="hero-section"
-      className="relative z-[1] flex h-screen w-full items-center justify-center"
+      className="relative z-[1] flex h-screen w-full items-center justify-center overflow-x-clip"
     >
       <div className="relative flex h-full w-full max-w-[1180px] items-center px-5 tb:max-w-[900px] tb:px-[30px] dt:max-w-[1180px] dt:px-0">
         <div className="relative flex w-full flex-1 flex-col justify-center">
