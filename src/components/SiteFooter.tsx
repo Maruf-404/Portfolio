@@ -7,7 +7,7 @@ const QUICK_LINKS: NavLink[] = [
   { label: "About Me", href: "#bio-section" },
   { label: "Skills", href: "#skills" },
   { label: "Experience", href: "#experience" },
-  { label: "Works", href: "#" },
+  { label: "Projects", href: "#projects" },
   { label: "Contact", href: "#contact" },
 ];
 
