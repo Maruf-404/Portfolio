@@ -151,7 +151,12 @@ export default function CaseStudyModal({
               <X size={16} weight="bold" aria-hidden="true" />
             </button>
 
-            <div className="relative z-10 flex flex-col overflow-y-auto p-5 pb-8 sm:p-6 sm:pb-9 md:p-8 md:pb-10">
+            {/* data-lenis-prevent: Lenis hijacks wheel events even while stopped,
+                which makes this nested scroller wheel-dead without it */}
+            <div
+              data-lenis-prevent
+              className="relative z-10 flex min-h-0 flex-col overflow-y-auto p-5 sm:p-6 md:p-8"
+            >
               {/* header */}
               {project.sector && (
                 <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-ink-50">
@@ -261,12 +266,16 @@ export default function CaseStudyModal({
                 ))}
               </div>
 
-              {/* CTAs — store download buttons plus website link; each renders
-                  only when its URL is set (placeholder "#" links are omitted) */}
-              {(project.appStoreUrl ||
-                project.playStoreUrl ||
-                (project.link && project.link !== "#")) && (
-                <div className="mt-7 flex flex-wrap items-center gap-3">
+            </div>
+
+            {/* CTAs — pinned footer below the scroll area so the buttons are
+                always visible; each renders only when its URL is set
+                (placeholder "#" links are omitted) */}
+            {(project.appStoreUrl ||
+              project.playStoreUrl ||
+              (project.link && project.link !== "#")) && (
+              <div className="relative z-10 shrink-0 border-t border-black-10 px-5 py-4 sm:px-6 md:px-8 md:py-5">
+                <div className="flex flex-wrap items-center gap-3">
                   {project.appStoreUrl && (
                     <a
                       href={project.appStoreUrl}
@@ -300,8 +309,8 @@ export default function CaseStudyModal({
                     </a>
                   )}
                 </div>
-              )}
-            </div>
+              </div>
+            )}
           </motion.div>
         </motion.div>
       )}

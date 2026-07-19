@@ -36,7 +36,7 @@ export const projects: Project[] = [
     ],
     coverScreenshot: "/images/kittyhawk-home.jpeg",
     stack: ["REACT NATIVE", "NODE.JS", "FIREBASE", "SUPABASE"],
-    link: "https://kittyhawk.com",
+    link: "https://www.kittyhawk.global/",
     appStoreUrl: "https://apps.apple.com/us/app/kittyhawk/id6756491885",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.kittyhawk",
     featured: true,
