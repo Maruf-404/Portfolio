@@ -117,7 +117,7 @@ function HeroSection() {
             Download Resume
           </a>
           <p className="text-[18px] leading-[1.4em] tracking-[-0.04em] text-ink">
-            <WordReveal text="/BUILDING SINCE 2022" blur={6} />
+            <WordReveal text="/BUILDING SINCE 2024" blur={6} />
           </p>
         </div>
       </div>
