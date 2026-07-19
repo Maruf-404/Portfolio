@@ -294,7 +294,7 @@ export default function CaseStudyModal({
                       href={project.link}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex min-h-11 items-center justify-center gap-2 whitespace-nowrap rounded-full border border-ink bg-cream px-5 text-sm font-medium text-ink transition-colors duration-300 hover:bg-ink hover:text-cream active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+                      className="inline-flex min-h-11 items-center justify-center gap-2 whitespace-nowrap rounded-full border border-ink bg-ink px-5 text-sm font-medium text-cream transition-colors duration-300 hover:bg-cream hover:text-ink active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
                     >
                       Website <ArrowUpRight size={16} weight="bold" aria-hidden="true" />
                     </a>
