@@ -159,7 +159,7 @@
 html,
 .themed-scrollbar {
   scrollbar-width: thin;
-  scrollbar-color: rgba(17, 17, 17, 0.3) transparent;
+  scrollbar-color: var(--ink) transparent;
 }
 html::-webkit-scrollbar,
 .themed-scrollbar::-webkit-scrollbar {
@@ -172,12 +172,8 @@ html::-webkit-scrollbar-track,
 }
 html::-webkit-scrollbar-thumb,
 .themed-scrollbar::-webkit-scrollbar-thumb {
-  background: rgba(17, 17, 17, 0.3);
+  background: var(--ink);
   border-radius: 9999px;
-}
-html::-webkit-scrollbar-thumb:hover,
-.themed-scrollbar::-webkit-scrollbar-thumb:hover {
-  background: rgba(17, 17, 17, 0.5);
 }
 html::-webkit-scrollbar-button,
 .themed-scrollbar::-webkit-scrollbar-button {

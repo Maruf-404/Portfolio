@@ -259,7 +259,7 @@ export default function CaseStudyModal({
                 {project.stack.map((s) => (
                   <span
                     key={s}
-                    className="inline-flex items-center rounded-full border border-ink/15 bg-ink/4 px-3 py-1 font-mono text-[11px] uppercase tracking-[0.12em] text-ink-50"
+                    className="inline-flex items-center rounded-full border border-ink/15 bg-ink/4 px-3 py-1 font-mono text-[11px] uppercase tracking-[0.12em] text-ink"
                   >
                     {s}
                   </span>
