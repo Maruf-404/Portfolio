@@ -137,23 +137,23 @@ function BioSection() {
             <WordReveal text="Hey!" />
           </h2>
           <p className="whitespace-pre-wrap text-[22px] font-semibold leading-[1.4em] tracking-[-0.04em] text-ink">
-            I&apos;m Maruf, a React Native &amp; MERN Stack developer based in
-            India, building production mobile apps used by thousands.
+            I&apos;m Maruf Khan, a full-stack mobile engineer.
           </p>
         </div>
         <div className="flex w-full flex-col items-start justify-end gap-5 tb:w-auto tb:max-w-[360px] tb:flex-1 tb:self-stretch">
           <Appear blur={6}>
             <div className="flex flex-col gap-5">
               <p className="text-[18px] leading-[1.4em] tracking-[-0.04em] text-ink">
-                React Native and MERN Stack developer with hands-on production
-                experience building large-scale mobile apps used by thousands.
-                Currently contracted via CNEL India to Kittyhawk (US) — a social
-                networking platform for pilots.
+                I build products end to end, from design and development to
+                deployment on iOS and Android. I work directly with founders
+                to turn ideas into shipped apps.
               </p>
               <p className="text-[18px] leading-[1.4em] tracking-[-0.04em] text-ink">
-                Specialized in performance optimization, API efficiency, MobX
-                state management, and cross-platform mobile development using
-                React Native CLI.
+                Before that, I shipped apps for founders in the US, UK, and
+                Dubai, including an e-commerce app live on both stores and a
+                home services marketplace I built alone in two months. If
+                you have an app that needs building, fixing, or rebuilding,
+                that&apos;s the work I do.
               </p>
             </div>
           </Appear>

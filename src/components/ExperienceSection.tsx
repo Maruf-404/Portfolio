@@ -15,16 +15,17 @@ const EXPERIENCE = [
     company: "Kittyhawk",
     role: "Software Developer — React Native",
     period: "Dec 2025 – Present",
-    location: "Remote · US Contract",
+    location: "Remote · US",
     points: [
-      "Optimized API call performance by 60% on Kittyhawk — a large-scale social networking platform for pilots combining features of Instagram, LinkedIn, and Twitter — serving thousands of active users on App Store and Play Store.",
-      "Resolved 100+ Jira-tracked bugs and developed new screens and features across a massive React Native codebase using MobX, Unistyles, and React Native CLI, functioning as an embedded team member due to the scale and complexity of the application.",
+      "Own the home feed and ship features across a React Native app serving 30,000+ users; built Orville, the AI assistant inside the app; cut API latency by 60% and resolved 500+ production bugs.",
+      "Built offline caching with AsyncStorage and MMKV for low-connectivity use, while working across chat and the Next.js web platform.",
+      "Handled native releases through Xcode and Gradle to the App Store and Play Store, turning Figma designs into pixel-perfect iOS and Android screens.",
     ],
   },
   {
     company: "CNEL India",
     role: "Software Developer",
-    period: "Dec 2025 – Present",
+    period: "July 2024 – Dec 2025",
     location: "Jaipur, India",
     points: [
       "Designed, developed, and deployed multiple Android & iOS apps independently, managing the full development lifecycle from feature building to production release on both stores.",
